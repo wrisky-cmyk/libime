@@ -117,8 +117,17 @@ public:
 
     /**
      * Set a word filter to filter out the matched word. The filter will be
-     * applied to all the word matching, including the candidates and
-     * hasMatchingWords, but not reverseLookup and wordExists.
+     * applied to all the word matching that produces candidates (i.e.
+     * matchWords), but not to the queries that ask about the dictionary
+     * content itself: hasMatchingWords, hasOneMatchingWord, reverseLookup and
+     * wordExists.
+     *
+     * The distinction matters because the filter expresses a display
+     * preference, while hasMatchingWords is used by the input method core to
+     * decide whether a typed code is still a valid prefix. Letting the filter
+     * hide an existing code makes the code look nonexistent and triggers
+     * auto-segmenting of the prefix, which commits a different word than the
+     * user asked for.
      *
      * Pass an empty filter to remove the existing filter.
      *

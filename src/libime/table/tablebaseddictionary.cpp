@@ -448,11 +448,11 @@ void TableBasedDictionaryPrivate::insertDataLine(std::string_view buf,
 
 bool TableBasedDictionaryPrivate::matchWordsInternal(
     std::string_view code, TableMatchMode mode, bool onlyChecking,
-    const TableMatchCallback &callback) const {
+    const TableMatchCallback &callback, bool ignoreFilter) const {
     auto t0 = std::chrono::high_resolution_clock::now();
 
     TableMatchCallback filteredCallback = callback;
-    if (wordFilter_) {
+    if (wordFilter_ && !ignoreFilter) {
         filteredCallback =
             [this, &callback](std::string_view code, std::string_view word,
                               uint32_t index, PhraseFlag flag) {
@@ -1516,32 +1516,46 @@ bool TableBasedDictionary::hasMatchingWords(std::string_view code,
 bool TableBasedDictionary::hasMatchingWords(std::string_view code) const {
     FCITX_D();
     bool hasMatch = false;
+    // The word filter is a presentation policy: it decides which candidates
+    // are offered to the user, not whether a code exists in the table. Callers
+    // use this to decide whether the typed code is a valid prefix (see
+    // TableContext::typeOneChar's no-match auto-select), so it must report the
+    // unfiltered truth. Otherwise a filtered-away word makes the code look
+    // nonexistent and the prefix gets committed as a separate segment.
     d->matchWordsInternal(
         code, TableMatchMode::Prefix, true,
         [&hasMatch](std::string_view, std::string_view, uint32_t, PhraseFlag) {
             hasMatch = true;
             return false;
-        });
+        },
+        /*ignoreFilter=*/true);
     return hasMatch;
 }
 
 bool TableBasedDictionary::hasOneMatchingWord(std::string_view code) const {
     // User dict may have the same entry, so we need to check if it is the same.
+    FCITX_D();
     std::optional<std::tuple<std::string, std::string>> previousMatch;
-    matchWords(code, TableMatchMode::Prefix,
-               [&previousMatch](std::string_view code, std::string_view word,
-                                uint32_t, PhraseFlag) {
-                   if (previousMatch) {
-                       if (std::get<0>(*previousMatch) == code &&
-                           std::get<1>(*previousMatch) == word) {
-                           return true;
-                       }
-                       previousMatch.reset();
-                       return false;
-                   }
-                   previousMatch.emplace(code, word);
-                   return true;
-               });
+    // Same rationale as hasMatchingWords: this answers "does the table hold a
+    // single entry for this code", which must not depend on the display
+    // filter, otherwise filtering a rival candidate can make the code look
+    // unique and trigger an unwanted auto-select.
+    d->matchWordsInternal(
+        code, TableMatchMode::Prefix, false,
+        [&previousMatch](std::string_view code, std::string_view word,
+                         uint32_t, PhraseFlag) {
+            if (previousMatch) {
+                if (std::get<0>(*previousMatch) == code &&
+                    std::get<1>(*previousMatch) == word) {
+                    return true;
+                }
+                previousMatch.reset();
+                return false;
+            }
+            previousMatch.emplace(code, word);
+            return true;
+        },
+        /*ignoreFilter=*/true);
     return previousMatch.has_value();
 }
 

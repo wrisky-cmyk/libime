@@ -437,8 +437,12 @@ void testWordFilter() {
         [](std::string_view word) { return word != "镕"; });
     testMatch(table, "xycq", {"统"}, false);
     testMatch(table, "qpwk", {}, false);
-    FCITX_ASSERT(!table.hasMatchingWords("qpwk"));
+    // The filter hides candidates, but it does not change what the table
+    // contains. hasMatchingWords must keep reporting the real answer, and
+    // hasOneMatchingWord must not be fooled into thinking the code is unique.
+    FCITX_ASSERT(table.hasMatchingWords("qpwk"));
     FCITX_ASSERT(table.hasMatchingWords("xyc"));
+    FCITX_ASSERT(table.hasOneMatchingWord("qpwk"));
     // Filter does not affect reverseLookup.
     FCITX_ASSERT(table.reverseLookup("镕") == "qpwk");
     // Filter does not affect wordExists.

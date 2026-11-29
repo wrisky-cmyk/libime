@@ -90,7 +90,8 @@ public:
     void insertDataLine(std::string_view buf, bool user);
     bool matchWordsInternal(std::string_view code, TableMatchMode mode,
                             bool onlyChecking,
-                            const TableMatchCallback &callback) const;
+                            const TableMatchCallback &callback,
+                            bool ignoreFilter = false) const;
 
     bool validateHints(std::vector<std::string> &hints,
                        const TableRule &rule) const;
