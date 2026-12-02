@@ -28,7 +28,7 @@ sha256sums=()
 # The upstream table tarball carries its own wbx.txt. If that copy wins over
 # the in-tree one the dict loses every local addition and comes out at 99774
 # entries instead of 112988, so the build checks the exact byte size.
-_wbx_size=2402187
+_wbx_size=2402661
 
 # No tarball to fetch: build the checkout this PKGBUILD lives in. The
 # PKGBUILD sits in packaging/arch, so walk up to the repository root.
