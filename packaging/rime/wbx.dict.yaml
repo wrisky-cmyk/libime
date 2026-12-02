@@ -171,6 +171,7 @@ columns:
 蔕	aaqh	0
 匿名	aaqk	8698
 工包	aaqn	0
+工银	aaqv	0
 工贸	aaqy	8722
 戔	aar	0
 匿报	aarb	3535
@@ -1535,6 +1536,7 @@ columns:
 牙垢	ahfr	3532
 邪教	ahft	59683
 基督教	ahft	25503
+雅培	ahfu	0
 雅致	ahgc	10429
 雅静	ahge	4143
 雅正	ahgh	3584
@@ -2133,6 +2135,7 @@ columns:
 斮	ajrh	0
 昔年	ajrh	4844
 募捐	ajrk	16179
+募投	ajrm	0
 划拨	ajrn	13183
 草拟	ajrn	8845
 暮气	ajrn	5591
@@ -2797,6 +2800,7 @@ columns:
 巨雷	anfl	0
 巨献	anfm	0
 藯	anfn	0
+营改增	anfu	0
 巨型	anga	18109
 世事	angk	16926
 戼	angn	0
@@ -3075,6 +3079,7 @@ columns:
 螢	apj	0
 蒙昧	apjf	6648
 劳师	apjg	0
+苏宁电器	apjk	0
 萤	apju	6640
 蓂	apju	0
 荣归	apjv	4033
@@ -3421,6 +3426,7 @@ columns:
 葱白	aqrr	4491
 芴	aqrr	0
 殴打	aqrs	15787
+获批	aqrx	0
 茐	aqry	0
 蔱	aqs	0
 警械	aqsa	0
@@ -4025,6 +4031,7 @@ columns:
 蘭	augi	0
 苦差事	augk	0
 蓔	augo	0
+东北亚	augo	15883
 颐养天年	augr	4389
 燕麦	augt	7648
 邪门歪道	augu	3911
@@ -4791,6 +4798,7 @@ columns:
 药丸	axvy	6099
 蒶	axw	0
 药盒	axwg	0
+药企	axwh	0
 蒶	axwv	0
 蕴含	axwy	18501
 芘	axx	0
@@ -6533,6 +6541,7 @@ columns:
 阿婆	bsih	0
 陕西省	bsit	0
 耳根清净	bsiu	0
+阿盟	bsje	0
 阿里	bsjf	0
 阿曼	bsjl	0
 阿	bsk	143781
@@ -6871,6 +6880,7 @@ columns:
 聣	bvqn	0
 了如指掌	bvri	9942
 限制	bvrm	128700
+限行	bvtf	0
 限乘	bvtu	0
 限养	bvud	0
 限产	bvut	5392
@@ -6908,6 +6918,7 @@ columns:
 墜	bwe	0
 队服	bweb	0
 墜	bwef	0
+限售股	bwem	0
 险胜	bwet	11562
 聄	bwet	0
 附	bwf	149476
@@ -7037,6 +7048,7 @@ columns:
 联合会	bwwf	0
 职代会	bwwf	10509
 队伍	bwwg	263157
+险企	bwwh	0
 阿伏伽德罗常量	bwwj	0
 险僻	bwwn	0
 取保候审	bwwp	6435
@@ -8873,6 +8885,7 @@ columns:
 预产期	cuad	4224
 骈	cuah	0
 駢	cuah	0
+对冲基金	cuaq	0
 驣	cudc	0
 对立面	cudm	9387
 騚	cue	0
@@ -12917,6 +12930,7 @@ columns:
 春树暮云	dsaf	0
 奇巧	dsag	5193
 奇功	dsal	7112
+奇艺	dsan	0
 大本营	dsap	13536
 奇葩	dsar	8263
 奇耻	dsbh	0
@@ -12947,6 +12961,7 @@ columns:
 厢	dsh	0
 矴	dsh	0
 廂	dsh	0
+奇虎	dsha	0
 厢	dshd	0
 大材小用	dsie	4297
 厅堂	dsip	8566
@@ -13176,6 +13191,7 @@ columns:
 百舸争流	dtqi	0
 故名	dtqk	0
 硪	dtr	0
+三季报	dtrb	0
 克敌制胜	dtre	6255
 矿物质	dtrf	0
 在我看来	dtrg	0
@@ -13491,6 +13507,7 @@ columns:
 百分百	dwdj	0
 百依百顺	dwdk	5845
 顾全大局	dwdn	0
+泰达	dwdp	0
 克伦威尔	dwdq	0
 有凭有据	dwdr	0
 百货大楼	dwds	0
@@ -14986,6 +15003,7 @@ columns:
 肌	em	0
 腆	ema	0
 悬崖勒马	emac	6985
+股基	emad	0
 膿	emae	0
 股东	emai	34764
 腆	emaw	0
@@ -15487,6 +15505,7 @@ columns:
 膘	esfi	8632
 腰鼓	esfk	8914
 彩霞	esfn	7254
+股票型	esga	0
 采到	esgc	0
 彩球	esgf	5979
 膝下	esgh	7109
@@ -17027,12 +17046,14 @@ columns:
 垅	fdx	0
 需经	fdxc	0
 教研组	fdxe	0
+二三线	fdxg	0
 垅	fdxn	0
 城乡	fdxt	78094
 城郭	fdyb	5073
 志存高远	fdyf	0
 震颤	fdyl	10157
 城市	fdym	833333
+二套房	fdyn	0
 场面话	fdyt	0
 城府	fdyw	6261
 土石方	fdyy	7750
@@ -18121,6 +18142,7 @@ columns:
 超强	fhxk	0
 赴约	fhxq	5928
 起疑	fhxt	5807
+走弱	fhxu	0
 真丝	fhxx	9470
 超编	fhxy	6683
 圤	fhy	0
@@ -18767,6 +18789,7 @@ columns:
 嘉定	fkpg	0
 喜宴	fkpj	0
 嘉宾	fkpr	19984
+嘉实	fkpu	0
 露宿	fkpw	7161
 吉它	fkpx	0
 吉祥	fkpy	18428
@@ -19141,6 +19164,7 @@ columns:
 才尽其用	fnae	0
 专著	fnaf	21054
 壽	fnaf	0
+卖萌	fnaj	0
 卖艺	fnan	8362
 垊	fnan	0
 翿	fnan	0
@@ -21026,6 +21050,7 @@ columns:
 堆砌	fwda	7968
 无伤大雅	fwda	4949
 塅	fwdc	0
+十八大	fwdd	0
 去伪存真	fwdf	5806
 堆存	fwdh	0
 十传百	fwdj	0
@@ -21838,6 +21863,7 @@ columns:
 不出所料	gbro	6357
 顿挫	gbrw	0
 五子棋	gbsa	3970
+副院长	gbta	0
 顿生	gbtg	0
 屯积	gbtk	4060
 顿释	gbto	0
@@ -22658,6 +22684,7 @@ columns:
 球杆	gfsf	0
 亚运村	gfsf	8235
 歼击机	gfsm	6974
+麦考林	gfss	0
 来者可追	gfsw	0
 不堪入耳	gftb	0
 不堪入目	gfth	5819
@@ -23935,6 +23962,7 @@ columns:
 更少	gjit	0
 死里逃生	gjit	6739
 理当	gjiv	8494
+惠誉	gjiw	0
 一日游	gjiy	0
 琩	gjj	0
 更紧	gjjc	0
@@ -24221,6 +24249,7 @@ columns:
 带累	gklx	4617
 融	gkm	34867
 事典	gkma	0
+豆邮	gkmb	0
 鞷	gkmf	0
 鹝	gkmg	0
 鷊	gkmg	0
@@ -25906,6 +25935,7 @@ columns:
 不自在	gtdh	0
 不辞而别	gtdk	7278
 麺	gtdm	0
+政策面	gtdm	0
 焉知非福	gtdp	0
 麦克	gtdq	0
 不得而知	gtdt	11135
@@ -27564,6 +27594,7 @@ columns:
 上游	hhiy	36023
 上流	hhiy	9839
 上紧	hhjc	5445
+上师	hhjg	0
 瞌睡虫	hhjh	3564
 上映	hhjm	9344
 上照	hhjv	4921
@@ -28741,6 +28772,7 @@ columns:
 具体来说	hwgy	0
 瞪眼	hwhv	9613
 龌龊	hwhw	8336
+具足	hwkh	0
 瞪圆	hwlk	0
 齿轮	hwlw	7850
 瞧见	hwmq	16714
@@ -28975,6 +29007,7 @@ columns:
 上市公司	hywn	0
 眩人	hyww	0
 眩	hyx	0
+上证综	hyxp	0
 眩	hyxy	0
 盿	hyy	0
 上座率	hyyx	7073
@@ -29912,6 +29945,7 @@ columns:
 潜在	ifdh	34340
 满载而归	ifdj	6059
 濡	ifdj	0
+洁面	ifdm	0
 潜龙	ifdx	0
 汗脚	ifef	3524
 尘肺	ifeg	5508
@@ -30754,6 +30788,7 @@ columns:
 淑女	ihvv	8532
 婆娘	ihvy	11896
 濉	ihw	0
+小贷	ihwa	0
 波段	ihwd	9598
 小传	ihwf	6807
 小便	ihwg	8998
@@ -31441,6 +31476,7 @@ columns:
 溳	ikmy	0
 洖	ikn	0
 洖	iknd	0
+湘鄂情	ikng	0
 溃烂	ikou	6650
 掌中宝	ikpg	0
 溃军	ikpl	0
@@ -33081,6 +33117,7 @@ columns:
 派往	irty	0
 派头	irud	11911
 洗手间	iruj	7976
+浙商	irum	0
 激将	iruq	3737
 汽门	iruy	0
 激怒	irvc	12613
@@ -33987,6 +34024,7 @@ columns:
 潣	iuyy	0
 当	iv	13745
 潯	iva	0
+当期	ivad	0
 潯	ivaf	0
 湼	ivag	0
 当世	ivan	6142
@@ -34115,6 +34153,7 @@ columns:
 津要	ivsv	3658
 梁柱	ivsy	4982
 涒	ivt	0
+当季	ivtb	0
 浸透	ivte	12457
 当选	ivtf	58292
 当先	ivtf	12928
@@ -34729,6 +34768,7 @@ columns:
 汉语拼音	iyru	0
 小试牛刀	iyrv	0
 流失	iyrw	47824
+沪指	iyrx	0
 灖	iys	0
 灖	iysd	0
 游标	iysf	0
@@ -36041,6 +36081,7 @@ columns:
 晛	jhqn	0
 蜆	jhqn	0
 冒犯	jhqt	8458
+申银	jhqv	0
 畃	jhqy	0
 虫卵	jhqy	6821
 申报	jhrb	48332
@@ -36593,6 +36634,7 @@ columns:
 电导	jnnf	0
 蠅	jnng	0
 蟤	jnnw	0
+电煤	jnoa	0
 电灶	jnof	3574
 电焊	jnoj	6537
 电火	jnoo	0
@@ -36841,6 +36883,7 @@ columns:
 剔出	jqbm	0
 蝬	jqbt	0
 剔除	jqbw	10998
+易观	jqcm	0
 蟾	jqd	0
 蛫	jqdb	0
 晞	jqdh	0
@@ -37060,6 +37103,7 @@ columns:
 蛈	jrwy	0
 蛛丝	jrxx	0
 蚸	jry	0
+景气度	jrya	0
 歇后语	jryg	5465
 曒	jryt	0
 蚸	jryy	0
@@ -37440,6 +37484,7 @@ columns:
 曦	jugt	0
 蟻	jugt	0
 蜕皮	juhc	5163
+时间点	juhk	0
 日益频繁	juht	0
 暗紫	juhx	0
 暗渠	juia	3865
@@ -37872,6 +37917,7 @@ columns:
 蠩	jyfj	0
 明文规定	jyfp	0
 旷远	jyfq	4008
+星座运势	jyfr	0
 影都	jyft	0
 蛀	jyg	7972
 景致	jygc	13131
@@ -38113,6 +38159,7 @@ columns:
 嚥	kau	0
 吃苦头	kaud	4835
 囒	kaui	0
+中东部	kauk	0
 嚥	kauo	0
 哄闹	kauy	4213
 哄	kaw	11721
@@ -38268,6 +38315,7 @@ columns:
 嘎巴	kdcn	7536
 吰	kdcy	0
 跑龙套	kddd	4980
+顺丰	kddh	0
 顺达	kddp	0
 嚘	kde	0
 嘠	kdea	0
@@ -38360,6 +38408,7 @@ columns:
 顺祝	kdpy	0
 哒	kdpy	0
 嘎然	kdqd	0
+喀布尔	kdqi	18853
 吃大锅饭	kdqq	6170
 踏破铁鞋无觅处	kdqt	0
 遗大投艰	kdrc	0
@@ -39226,6 +39275,7 @@ columns:
 跨界	khlw	0
 跺	khm	12897
 跥	khm	0
+中邮	khmb	0
 中央	khmd	452488
 蹦	khme	30707
 贵贱	khmg	9399
@@ -39377,6 +39427,7 @@ columns:
 踏板	khsr	8413
 跨栏	khsu	5741
 中校	khsu	7680
+中概	khsv	0
 中枪	khsw	0
 中楷	khsx	3581
 路	kht	704225
@@ -39556,6 +39607,7 @@ columns:
 躋	khyf	0
 躕	khyf	0
 跓	khyg	0
+中证	khyg	0
 躋	khyh	0
 跻	khyj	0
 躋	khyj	0
@@ -39643,6 +39695,7 @@ columns:
 顺水推舟	kirt	6767
 吵醒	kisg	0
 吵	kit	39556
+中小盘	kite	0
 中学生	kitg	38677
 嘴尖舌头快	kitn	0
 吵	kitt	39556
@@ -40403,6 +40456,7 @@ columns:
 唰	knmj	0
 噀	knn	0
 叫屈	knnb	5092
+中情局	knnn	0
 噀	knnw	0
 叼烟	knol	0
 叫冤	knpq	0
@@ -41316,6 +41370,7 @@ columns:
 中华民族	kwny	86956
 喉炎	kwoo	3738
 只字	kwpb	0
+唯冠	kwpf	0
 哈密	kwpn	0
 唯实	kwpu	0
 嗲	kwq	6797
@@ -41553,6 +41608,7 @@ columns:
 忠言逆耳	kyub	4168
 哼着	kyud	0
 嚌	kyuh	0
+中高端	kyum	0
 咳痰	kyuo	0
 啷	kyv	0
 啷	kyvb	0
@@ -42706,6 +42762,7 @@ columns:
 四溅	lhim	6739
 四海	lhit	20988
 四溢	lhiu	0
+甲流	lhiy	0
 罩	lhj	27371
 四时	lhjf	9650
 甲虫	lhjh	6996
@@ -43097,6 +43154,7 @@ columns:
 辑录	lkvi	6373
 轵	lkw	0
 嗧	lkwa	0
+加仓	lkwb	0
 加值	lkwf	0
 回嗔作喜	lkwf	0
 回合	lkwg	21997
@@ -43632,6 +43690,7 @@ columns:
 软糖	lqoy	4003
 逻	lqp	0
 邏	lqp	0
+加多宝	lqpg	0
 逻	lqpi	0
 累卵之危	lqpq	0
 黯然神伤	lqpw	5509
@@ -44049,6 +44108,7 @@ columns:
 罿	lujf	0
 较量	lujg	32856
 较早	lujh	0
+国美电器	lujk	0
 回头是岸	lujm	4158
 较易	lujq	0
 回头路	lukh	4263
@@ -44675,6 +44735,7 @@ columns:
 贆	mdd	0
 贆	mddd	0
 岩石	mddg	27037
+几百万	mddn	0
 骨碌碌	mddv	5406
 岩礁	mddw	0
 贿	mde	0
@@ -44794,6 +44855,7 @@ columns:
 峽	mdw	0
 见面会	mdwf	0
 嵟	mdwg	0
+央企	mdwh	0
 賰	mdwj	0
 鴦	mdwo	0
 炭盆	mdwv	3914
@@ -44963,6 +45025,7 @@ columns:
 周三	mfdg	0
 嶿	mfdj	0
 见过面	mfdm	0
+几十万	mfdn	0
 峙	mff	0
 亗	mff	0
 风雨无阻	mffb	6775
@@ -45094,6 +45157,7 @@ columns:
 财	mft	45526
 財	mft	0
 周长	mfta	6588
+财季	mftb	0
 周知	mftd	4811
 赌徒	mftf	7394
 雕版	mfth	4269
@@ -45130,6 +45194,7 @@ columns:
 同志们	mfwu	0
 财货	mfwx	0
 财经	mfxc	46490
+周线	mfxg	0
 风趣幽默	mfxl	0
 财运亨通	mfyc	0
 周庄	mfyf	0
@@ -46158,6 +46223,7 @@ columns:
 骨鲠在喉	mqdk	3867
 网页	mqdm	16353
 见面	mqdm	86169
+网秦	mqdw	0
 赡	mqdy	0
 嶦	mqdy	0
 贍	mqdy	0
@@ -46331,6 +46397,7 @@ columns:
 网捕	mqrg	0
 风挡	mqri	4831
 网扣	mqrk	0
+风投	mqrm	0
 风气	mqrn	43327
 见鬼	mqrq	8682
 岉	mqrt	0
@@ -46361,6 +46428,7 @@ columns:
 购物	mqtr	36982
 风箱	mqts	9171
 见笑	mqtt	6532
+网签	mqtw	0
 购入	mqty	0
 岁	mqu	1149425
 亗	mqu	0
@@ -46402,6 +46470,7 @@ columns:
 网袋	mqwa	4683
 网段	mqwd	0
 风传	mqwf	5407
+购债	mqwg	0
 网企	mqwh	0
 岁修	mqwh	0
 刚体	mqws	0
@@ -47221,6 +47290,7 @@ columns:
 嵉	myp	0
 赃官	mypn	4276
 嵉	myps	0
+凡客	mypt	0
 由衷之言	mypy	3995
 同谋犯	myqt	0
 山高皇帝远	myrf	0
@@ -48271,6 +48341,7 @@ columns:
 心平气和	ngrt	10834
 情势	ngrv	14295
 忙不迭	ngrw	8983
+恒指	ngrx	0
 刁横	ngsa	3527
 屋顶	ngsd	27936
 情不可却	ngsf	0
@@ -50160,6 +50231,7 @@ columns:
 飞跃	nukh	31201
 飞跑	nukh	11229
 慰问品	nukk	8692
+快递员	nukm	0
 悦	nukq	0
 飞吻	nukq	4381
 憎	nul	10406
@@ -51293,6 +51365,7 @@ columns:
 米老鼠	ofvn	6207
 灶君	ofvt	4568
 燯	ofwc	0
+数十亿	ofwn	0
 烤焦	ofwy	0
 烟雾弥漫	ofxi	0
 籿	ofy	0
@@ -52602,6 +52675,7 @@ columns:
 数九	ovvt	4202
 数值	ovwf	18402
 数个	ovwh	0
+数亿	ovwn	0
 数位	ovwu	0
 数人	ovww	0
 数组	ovxe	0
@@ -52625,6 +52699,7 @@ columns:
 粉砂	owdi	0
 粉面	owdm	0
 粉碎	owdy	31294
+类个股	owem	0
 粉肠	owen	3571
 粉彩	owes	5229
 烩	owf	6558
@@ -53542,6 +53617,7 @@ columns:
 守望	pfyn	8215
 宗族	pfyt	11041
 宗谱	pfyu	4223
+富士康	pfyv	0
 寒夜	pfyw	7142
 守夜	pfyw	6670
 赛过诸葛亮	pfyy	0
@@ -53587,6 +53663,7 @@ columns:
 写过	pgfp	0
 完整无缺	pgfr	0
 定都	pgft	6584
+定增	pgfu	0
 定规	pgfw	5304
 定型	pgga	12723
 定形	pgga	0
@@ -55393,6 +55470,7 @@ columns:
 安澜	pviu	0
 安曼	pvjl	0
 安歇	pvjq	5180
+安监	pvjt	0
 安顺	pvkd	0
 案号	pvkg	0
 案中	pvkh	0
@@ -58027,6 +58105,7 @@ columns:
 外资	qhuq	75757
 外亲	qhus	5393
 外道	qhut	4950
+外媒	qhva	0
 外舅	qhvl	0
 外姓	qhvt	4655
 外借	qhwa	4921
@@ -58152,6 +58231,7 @@ columns:
 鐣	qipr	0
 鏿	qips	0
 销案	qipv	0
+乐视	qipy	0
 铫	qiq	0
 锁钥	qiqe	4310
 锁链	qiql	7285
@@ -58225,6 +58305,7 @@ columns:
 鏗	qjc	0
 铿	qjcf	0
 旬	qjd	21932
+多晶硅	qjdf	0
 锡矿	qjdy	5108
 象	qje	146627
 金蝉脱壳	qjef	4263
@@ -58816,6 +58897,7 @@ columns:
 奐	qmwd	0
 负值	qmwf	0
 负债	qmwg	19085
+钢企	qmwh	0
 鑴	qmwk	0
 烉	qmwo	0
 铜像	qmwq	13226
@@ -59670,6 +59752,7 @@ columns:
 免冠照	qpjv	0
 鍕	qpl	0
 鍕	qplh	0
+乐视网	qpmq	0
 錧	qpn	0
 錧	qpnn	0
 鑏	qpns	0
@@ -59791,6 +59874,7 @@ columns:
 多于	qqgf	16024
 狼狈不堪	qqgf	6699
 金环	qqgg	0
+金正	qqgh	0
 镥	qqgj	0
 金融	qqgk	124223
 多事	qqgk	7100
@@ -60447,6 +60531,7 @@ columns:
 狙	qteg	0
 猙	qteh	0
 猺	qtem	0
+银行股	qtem	0
 锈	qten	13224
 銹	qten	0
 鏽	qten	0
@@ -61372,6 +61457,7 @@ columns:
 键位	qvwu	0
 争分	qvwv	0
 争价	qvww	0
+银华	qvwx	0
 雏	qvwy	0
 银红	qvxa	3611
 银线	qvxg	0
@@ -62934,6 +63020,7 @@ columns:
 摇晃	reji	18864
 年月日	rejj	0
 摇曳	rejx	14691
+摇号	rekg	0
 扩胸器	rekk	0
 授勋	rekm	6741
 拥吻	rekq	0
@@ -63933,6 +64020,7 @@ columns:
 捎	rieg	7735
 热泪盈眶	rieh	12260
 推波助澜	riei	8938
+白酒股	riem	0
 年深月久	rieq	0
 撑腰	ries	9897
 扫堂腿	riev	0
@@ -64623,7 +64711,9 @@ columns:
 抽验	rmcw	5507
 投	rmcy	133067
 揣	rmd	24509
+投顾	rmdb	0
 投奔	rmdf	12437
+投研	rmdg	0
 投在	rmdh	0
 揣	rmdj	24509
 缺页	rmdm	0
@@ -65202,6 +65292,7 @@ columns:
 搂在	rodh	0
 热火朝天	rofg	10766
 撲	rog	0
+指数型	roga	0
 擈	rogi	0
 执迷不悟	rogn	8037
 擈	rogw	0
@@ -68967,6 +69058,7 @@ columns:
 枝丫	sfuh	4707
 标间	sfuj	0
 樯	sfuk	0
+标普	sfuo	0
 橽	sfup	0
 标准	sfuw	264550
 杳无音讯	sfuy	4521
@@ -70077,6 +70169,7 @@ columns:
 椳	slge	0
 檈	slge	0
 檲	slgf	0
+楞严	slgo	0
 椢	slgy	0
 柙	slh	0
 李四光	sliq	0
@@ -71102,6 +71195,7 @@ columns:
 枖	stdy	0
 権	stdy	0
 梅县	steg	0
+权重股	stem	0
 橇	stf	0
 桁	stf	0
 栖息地	stfb	0
@@ -71372,6 +71466,7 @@ columns:
 可塑性	sunt	6926
 椪	suo	0
 标准煤	suoa	0
+权益类	suod	0
 椪	suog	0
 榜	sup	17625
 楴	suph	0
@@ -72254,6 +72349,7 @@ columns:
 长年	tarh	19603
 长逝	tarr	4886
 移花接木	tars	5559
+特斯拉	taru	0
 长势	tarv	11472
 长椅	tasd	0
 长杆	tasf	0
@@ -74008,6 +74104,7 @@ columns:
 筻	tgjq	0
 稉	tgjq	0
 秤星	tgjt	3745
+第一时间	tgju	12151
 重归	tgjv	0
 重影	tgjy	3778
 衙	tgk	0
@@ -74945,6 +75042,7 @@ columns:
 复电	tjjn	7620
 馤	tjjn	0
 很明显	tjjo	0
+复星	tjjt	0
 复归	tjjv	8202
 香味	tjkf	18761
 得逞	tjkg	15442
@@ -77957,6 +78055,7 @@ columns:
 身经百战	txdh	6598
 每页	txdm	0
 繁盛	txdn	7906
+每克	txdq	0
 千丝万缕	txdx	7709
 篆	txe	0
 每月	txee	0
@@ -79711,6 +79810,7 @@ columns:
 美工	ugaa	5374
 凄苦	ugad	6858
 道琼斯	ugad	0
+美东	ugai	0
 羡慕	ugaj	31196
 開	ugak	0
 病菌	ugal	13635
@@ -79751,6 +79851,7 @@ columns:
 闰月	ugee	4150
 靖	ugeg	0
 凊	ugeg	0
+美股	ugem	0
 美不胜收	ugen	7805
 决一胜负	ugeq	0
 前列腺	uger	8197
@@ -80886,6 +80987,7 @@ columns:
 美国之音	ulpu	0
 兽窟	ulpw	0
 曾祖	ulpy	4470
+闸蟹	ulqe	0
 背黑锅	ulqk	4329
 痴男怨女	ulqv	0
 装甲兵	ulrg	7256
@@ -82917,6 +83019,7 @@ columns:
 单引号	uxkg	0
 北路	uxkh	0
 弟兄	uxkq	36094
+北川	uxkt	0
 冀	uxl	16466
 凝固	uxld	19634
 北国	uxlg	11787
@@ -84054,7 +84157,9 @@ columns:
 女士们	vfwu	0
 那份	vfww	0
 寻人	vfww	0
+建华	vfwx	0
 妋	vfwy	0
+建信	vfwy	0
 如雷贯耳	vfxb	5294
 奸细	vfxl	8308
 那张	vfxt	0
@@ -84467,6 +84572,7 @@ columns:
 嬠	vkks	0
 孍	vkkt	0
 絮叨	vkkv	5440
+娃哈哈	vkkw	0
 劭	vkl	0
 如因	vkld	0
 召回	vklk	18499
@@ -85174,6 +85280,7 @@ columns:
 九月	vtee	0
 郡县	vteg	0
 妊	vtf	0
+九城	vtfd	0
 如入无人之境	vtff	0
 妊	vtfg	0
 群起	vtfh	6527
@@ -85746,6 +85853,7 @@ columns:
 代	wa	389863
 俴	waa	0
 代工	waaa	0
+佛菩萨	waab	0
 供其	waad	0
 侙	waaf	0
 侙	waag	0
@@ -86439,6 +86547,7 @@ columns:
 倚	wds	30211
 人面桃花	wdsa	0
 人非木石	wdsd	0
+优酷	wdsg	0
 倚	wdsk	30211
 僚机	wdsm	3799
 做梦	wdss	26588
@@ -86532,6 +86641,7 @@ columns:
 仍未	wefi	0
 优胜者	weft	0
 仴	weg	0
+偏股型	wega	0
 作用于	wegf	0
 伹	wegg	0
 剑胆琴心	wegn	0
@@ -86568,6 +86678,7 @@ columns:
 俀	wev	0
 俀	wevg	0
 仍会	wewf	0
+信用债	wewg	0
 拿腔作势	wewr	3559
 僜	wewu	0
 佣人	weww	11790
@@ -88420,6 +88531,7 @@ columns:
 假烟	wnol	0
 似火	wnoo	0
 假定	wnpg	16626
+人民军	wnpl	0
 假寐	wnpn	4801
 追补	wnpu	3749
 假案	wnpv	4933
@@ -90464,6 +90576,7 @@ columns:
 人丁	wwsg	5806
 俭朴	wwsh	8125
 人欲横流	wwsi	0
+谷歌	wwsk	0
 人机	wwsm	0
 人杰	wwso	8137
 丛林	wwss	13633
@@ -90606,6 +90719,7 @@ columns:
 傾	wxdm	0
 化成	wxdn	0
 人皆有之	wxdp	0
+华泰	wxdw	0
 华服	wxeb	0
 化肥	wxec	44091
 化脓	wxep	6581
@@ -90643,6 +90757,7 @@ columns:
 佛学	wxip	8557
 佛光	wxiq	4699
 倾洒	wxis	3947
+华润	wxiu	0
 华兴	wxiw	0
 倾注	wxiy	18426
 佛	wxj	44984
@@ -90679,10 +90794,12 @@ columns:
 倾心	wxny	14159
 华灯	wxos	8424
 佛家	wxpe	7492
+华宝	wxpg	0
 人给家足	wxpk	0
 华军	wxpl	0
 父母官	wxpn	7491
 化之	wxpp	0
+华安	wxpv	0
 华容	wxpw	0
 佛祖	wxpy	6867
 华氏	wxqa	0
@@ -109695,6 +109812,9 @@ T	yten	0
 触目成诵	qhdy	0
 触目经心	qhxn	0
 触石决木	qdus	0
+红衫军	xppl	0
+试水	yaii	0
+诺安	yapv	0
 言不逮意	ygvu	0
 言不顾行	ygdt	0
 言中事隐	ykgb	0
@@ -117404,6 +117524,7 @@ T	yten	0
 增值税率	fwty	0
 碎肉	dymw	0
 更上层楼	ghns	0
+比亚迪	xgmp	0
 庄桥	yfst	0
 货运站	wfuh	0
 亮马桥	ycst	0
@@ -117448,6 +117569,7 @@ T	yten	0
 汤山	inmm	0
 池袋	ibwa	0
 互助会	gewf	0
+红会	xawf	0
 应然	yiqd	0
 联线	buxg	0
 连锁业	lqog	0
@@ -119239,6 +119361,7 @@ T	yten	0
 办发	lwnt	0
 觉果	ipjs	0
 避而不见	ndgm	0
+红罐	xarm	0
 高锰酸盐	yqsf	0
 西数	sgov	0
 根纳季	sxtb	0
@@ -121252,3 +121375,10 @@ T	yten	0
 车充	lgyc	0
 磁吸	duke	0
 有哪些	dkhx	0
+领涨	wyix	0
+高科	ymtu	0
+广播网	yrmq	0
+方达	yydp	0
+该县	yyeg	0
+该股	yyem	0
+该国	yylg	0
