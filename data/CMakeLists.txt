@@ -51,20 +51,49 @@ install(FILES "${DICT_OUTPUT}" "${DICT_EXTB_OUTPUT}" DESTINATION "${LIBIME_INSTA
 
 set(TABLE_DICT_TAR "table-20240108.tar.zst")
 set(TABLE_DICT_URL "https://download.fcitx-im.org/data/${TABLE_DICT_TAR}")
-set(TABLE_TXT_FILES db.txt erbi.txt qxm.txt wanfeng.txt
-                      wbpy.txt wbx.txt zrm.txt cj.txt)
 fcitx5_download(table-dict-download ${TABLE_DICT_URL} ${TABLE_DICT_TAR}
                 3e9d87b04a393f131723472c8eaa860dd23c378a3d4f6a9005513b2a95b3614b)
-fcitx5_extract(table-dict-extract ${TABLE_DICT_TAR} DEPENDS table-dict-download
-               OUTPUT ${TABLE_TXT_FILES})
 
+# The upstream table tarball carries its own wbx.txt. wbx is instead taken from
+# the in-tree table below, which includes local additions, so the upstream copy
+# is expanded into a dedicated directory and dropped there. Expanding into
+# separate directories keeps the two from overwriting each other: fcitx5_extract
+# always unpacks into the current binary dir, so it cannot be used for this.
+set(TABLE_UPSTREAM_DIR "${CMAKE_CURRENT_BINARY_DIR}/table-upstream")
+set(TABLE_UPSTREAM_FILES db.txt erbi.txt qxm.txt wanfeng.txt wbpy.txt zrm.txt cj.txt)
+set(TABLE_UPSTREAM_OUTPUTS)
+foreach(TABLE_UPSTREAM_FILE ${TABLE_UPSTREAM_FILES})
+  list(APPEND TABLE_UPSTREAM_OUTPUTS "${TABLE_UPSTREAM_DIR}/${TABLE_UPSTREAM_FILE}")
+endforeach()
+add_custom_command(
+  OUTPUT ${TABLE_UPSTREAM_OUTPUTS}
+  COMMAND "${CMAKE_COMMAND}" -E make_directory "${TABLE_UPSTREAM_DIR}"
+  COMMAND "${CMAKE_COMMAND}" -E chdir "${TABLE_UPSTREAM_DIR}"
+          "${CMAKE_COMMAND}" -E tar x "${CMAKE_CURRENT_SOURCE_DIR}/${TABLE_DICT_TAR}"
+  COMMAND "${CMAKE_COMMAND}" -E rm -f "${TABLE_UPSTREAM_DIR}/wbx.txt"
+  DEPENDS table-dict-download)
+add_custom_target(table-dict-extract ALL DEPENDS ${TABLE_UPSTREAM_OUTPUTS})
+
+set(WBX_DICT_TAR "${CMAKE_CURRENT_SOURCE_DIR}/wbx-plus-20261202.tar.zst")
+set(WBX_DIR "${CMAKE_CURRENT_BINARY_DIR}/wbx")
+set(WBX_TXT "${WBX_DIR}/wbx.txt")
+add_custom_command(
+  OUTPUT "${WBX_TXT}"
+  COMMAND "${CMAKE_COMMAND}" -E make_directory "${WBX_DIR}"
+  COMMAND "${CMAKE_COMMAND}" -E chdir "${WBX_DIR}"
+          "${CMAKE_COMMAND}" -E tar x "${WBX_DICT_TAR}"
+  DEPENDS "${WBX_DICT_TAR}")
+add_custom_target(wbx-dict-extract ALL DEPENDS "${WBX_TXT}")
+
+set(TABLE_SOURCES ${TABLE_UPSTREAM_OUTPUTS} "${WBX_TXT}")
 set(TABLE_DICT_FILES)
-foreach(TABLE_TXT_FILE ${TABLE_TXT_FILES})
-  string(REPLACE .txt .main.dict TABLE_DICT_FILE ${TABLE_TXT_FILE})
-  add_custom_command(OUTPUT ${TABLE_DICT_FILE}
-                     DEPENDS ${TABLE_TXT_FILE} LibIME::tabledict
-                     COMMAND LibIME::tabledict ${TABLE_TXT_FILE} ${CMAKE_CURRENT_BINARY_DIR}/${TABLE_DICT_FILE})
-  list(APPEND TABLE_DICT_FILES ${CMAKE_CURRENT_BINARY_DIR}/${TABLE_DICT_FILE})
+foreach(TABLE_SRC ${TABLE_SOURCES})
+  get_filename_component(TABLE_NAME "${TABLE_SRC}" NAME_WE)
+  set(TABLE_DICT_FILE "${CMAKE_CURRENT_BINARY_DIR}/${TABLE_NAME}.main.dict")
+  add_custom_command(OUTPUT "${TABLE_DICT_FILE}"
+                     DEPENDS "${TABLE_SRC}" LibIME::tabledict
+                     COMMAND LibIME::tabledict "${TABLE_SRC}" "${TABLE_DICT_FILE}")
+  list(APPEND TABLE_DICT_FILES "${TABLE_DICT_FILE}")
 endforeach()
 
 add_custom_target(table-dict ALL DEPENDS ${TABLE_DICT_FILES})
