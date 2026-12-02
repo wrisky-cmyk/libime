@@ -9,3 +9,7 @@ test/cedarpp.h
 pkgbuild-build
 pkg/
 srcpkg/
+packaging/arch/pkgbuild-build/
+packaging/arch/pkg/
+packaging/arch/srcpkg/
+packaging/arch/*.pkg.tar.*
