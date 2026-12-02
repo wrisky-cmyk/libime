@@ -35,6 +35,16 @@ _wbx_size=2198631
 _src="$(cd "${startdir:-$PWD}/../.." && pwd)"
 
 build() {
+  # kenlm is an upstream git submodule, so a plain clone leaves it empty and
+  # cmake then fails with "No SOURCES given to target: kenlm". Fail early with
+  # the fix instead of an opaque cmake error.
+  if [[ ! -f "$_src/src/libime/core/kenlm/lm/model.hh" ]]; then
+    error "kenlm sources are missing at $_src/src/libime/core/kenlm."
+    error "It is a git submodule; fetch it first:"
+    error "    git submodule update --init --recursive"
+    return 1
+  fi
+
   local _b="$startdir/pkgbuild-build"
   rm -rf "$_b"
   # kenlm embeds __FILE__ paths into exception strings, which strip cannot
