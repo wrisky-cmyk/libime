@@ -6,3 +6,6 @@ test/cedarpp.h
 *.tar.*
 .*
 !data/wbx-plus-*.tar.zst
+pkgbuild-build
+pkg/
+srcpkg/
