@@ -4,17 +4,24 @@
 # data/wbx-plus-*.tar.zst ships in-tree and is compiled during the normal
 # build, so the installed wbx.main.dict carries the local word additions.
 # Everything else matches an unmodified libime release.
+#
+# The package is named libime-wbx so it can never be mistaken for the repo
+# package and never competes with it on version numbers. conflicts/replaces
+# make the two mutually exclusive; provides keeps fcitx5-chinese-addons happy
+# without patching it.
 
-pkgname=libime
+pkgname=libime-wbx
 pkgver=1.1.18
-pkgrel=99
-pkgdesc='A library to support generic input method implementation (local wbx table)'
+pkgrel=1
+pkgdesc='A library to support generic input method implementation (local rebuild with the wbx word additions)'
 arch=('x86_64')
 url='https://github.com/fcitx/libime'
 license=('LGPL')
-depends=('fcitx5')
+depends=('fcitx5' 'boost-libs')
 makedepends=('cmake' 'boost' 'extra-cmake-modules')
-provides=("libime=${pkgver}.1")
+provides=("libime=${pkgver}")
+conflicts=('libime')
+replaces=('libime')
 source=()
 sha256sums=()
 
