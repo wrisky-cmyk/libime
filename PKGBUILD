@@ -31,7 +31,7 @@ build() {
   rm -rf "$_b"
   # kenlm embeds __FILE__ paths into exception strings, which strip cannot
   # remove. Map the source root away so the package carries no local paths.
-  local _cflags="-O2 -ffile-prefix-map=$_src=."
+  local _cflags="-ffile-prefix-map=$_src=."
   cmake -S "$_src" -B "$_b" \
     -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_INSTALL_PREFIX=/usr \
