@@ -205187,89 +205187,89 @@ sort: by_weight
 做做	zuo zuo	0
 坐坐	zuo zuo	0
 做作业	zuo zuo ye	0
-A	A	-2
-AC米兰	A C mi lan	0
-ATM机	A T M ji	0
-AV	A V	0
-AV女优	A V nv you	0
-A股	A gu	0
-A片	A pian	0
-A型	A xing	0
-A座	A zuo	0
-B	B	-2
-B股	B gu	0
-B型	B xing	0
-B座	B zuo	0
-C	C	-2
-CD机	C D ji	0
-C盘	C pan	0
-C语言	C yu yan	0
-D	D	-2
-DNS	D N S	0
-DVD	D V D	0
-E	E	-2
-F	F	-2
-G	G	-2
-GPS	G P S	0
-GSM	G S M	0
-H	H	-2
-HDMI	H D M I	0
-HP	H P	0
-HTML	H T M L	0
-I	I	-2
-IBM	I B M	0
-iOS	I O S	0
-iPad	I P A D	0
-iPhone	I P O N E	0
-J	J	-2
-K	K	-2
-K线	K xian	0
-L	L	-2
-LCD	L C D	0
-LED	L E D	0
-M	M	-2
-N	N	-2
-NBA	N B A	0
-O	O	-2
-O型	O xing	0
-P	P	-2
-PC	P C	0
-PC版	P C ban	0
-PC机	P C ji	0
-PC游戏	P C you xi	0
-PDF	P D F	0
-PK	P K	0
-Q	Q	-2
-QQ	Q Q	0
-QQ号	Q Q hao	0
-QR码	Q R ma	0
-R	R	-2
-RSS阅读器	R S S yue du qi	0
-S	S	-2
-SD卡	S D ka	0
-S.H.E	S H E	0
-T	T	-2
-TCL	T C L	0
-T台	T tai	0
-T恤	T xu	0
-T恤衫	T xu shan	0
-U	U	-2
-UPS	U P S	0
-USB	U S B	0
-U盘	U pan	0
-U型锁	U xing suo	0
-V	V	-2
-VGA	V G A	0
-VPS	V P S	0
-W	W	-2
-X	X	-2
-X光	X guang	0
-X射线	X she xian	0
-X线	X xian	0
-Y	Y	-2
-Z	Z	-2
-ZZZ	Z Z Z	0
-阿Q	a Q	0
+A	a	-2
+AC米兰	a c mi lan	0
+ATM机	a t m ji	0
+AV	a v	0
+AV女优	a v nv you	0
+A股	a gu	0
+A片	a pian	0
+A型	a xing	0
+A座	a zuo	0
+B	b	-2
+B股	b gu	0
+B型	b xing	0
+B座	b zuo	0
+C	c	-2
+CD机	c d ji	0
+C盘	c pan	0
+C语言	c yu yan	0
+D	d	-2
+DNS	d n s	0
+DVD	d v d	0
+E	e	-2
+F	f	-2
+G	g	-2
+GPS	g p s	0
+GSM	g s m	0
+H	h	-2
+HDMI	h d m i	0
+HP	h p	0
+HTML	h t m l	0
+I	i	-2
+IBM	i b m	0
+iOS	i o s	0
+iPad	i p a d	0
+iPhone	i p o n e	0
+J	j	-2
+K	k	-2
+K线	k xian	0
+L	l	-2
+LCD	l c d	0
+LED	l e d	0
+M	m	-2
+N	n	-2
+NBA	n b a	0
+O	o	-2
+O型	o xing	0
+P	p	-2
+PC	p c	0
+PC版	p c ban	0
+PC机	p c ji	0
+PC游戏	p c you xi	0
+PDF	p d f	0
+PK	p k	0
+Q	q	-2
+QQ	q q	0
+QQ号	q q hao	0
+QR码	q r ma	0
+R	r	-2
+RSS阅读器	r s s yue du qi	0
+S	s	-2
+SD卡	s d ka	0
+S.H.E	s h e	0
+T	t	-2
+TCL	t c l	0
+T台	t tai	0
+T恤	t xu	0
+T恤衫	t xu shan	0
+U	u	-2
+UPS	u p s	0
+USB	u s b	0
+U盘	u pan	0
+U型锁	u xing suo	0
+V	v	-2
+VGA	v g a	0
+VPS	v p s	0
+W	w	-2
+X	x	-2
+X光	x guang	0
+X射线	x she xian	0
+X线	x xian	0
+Y	y	-2
+Z	z	-2
+ZZZ	z z z	0
+阿Q	a q	0
 阿阿	a a	0
 阿巴丹	a ba dan	0
 阿巴嘎旗	a ba ga qi	0
@@ -214011,7 +214011,7 @@ ZZZ	Z Z Z	0
 车舆	che yu	0
 车源	che yuan	0
 车辕	che yuan	0
-车载GPS	che zai G P S	0
+车载GPS	che zai g p s	0
 车仔面	che zai mian	0
 车掌	che zhang	0
 车阵	che zhen	0
@@ -222682,7 +222682,7 @@ ZZZ	Z Z Z	0
 多快	duo kuai	0
 多啦	duo la	0
 朵拉	duo la	0
-哆啦A梦	duo la A meng	0
+哆啦A梦	duo la a meng	0
 夺来	duo lai	0
 踱来踱去	duo lai duo qu	0
 躲来躲去	duo lai duo qu	0
@@ -237838,8 +237838,8 @@ ZZZ	Z Z Z	0
 记作	ji zuo	0
 极坐标	ji zuo biao	0
 极左派	ji zuo pai	0
-甲A	jia A	0
-甲B	jia B	0
+甲A	jia a	0
+甲B	jia b	0
 嘉爱	jia ai	0
 加按	jia an	0
 夹岸	jia an	0
@@ -243326,7 +243326,7 @@ ZZZ	Z Z Z	0
 卡卡布	ka ka bu	0
 咔咔咔	ka ka ka	0
 卡扣	ka kou	0
-卡拉OK	ka la O K	0
+卡拉OK	ka la o k	0
 卡拉布里亚	ka la bu li ya	0
 喀拉蚩	ka la chi	0
 卡拉格	ka la ge	0
@@ -256689,8 +256689,8 @@ ZZZ	Z Z Z	0
 凝注	ning zhu	0
 拧住	ning zhu	0
 宁宗	ning zong	0
-牛B	niu B	0
-牛X	niu X	0
+牛B	niu b	0
+牛X	niu x	0
 纽埃	niu ai	0
 纽奥良	niu ao liang	0
 扭摆	niu bai	0
@@ -265142,7 +265142,7 @@ ZZZ	Z Z Z	0
 僧衣	seng yi	0
 僧院	seng yuan	0
 僧肇	seng zhao	0
-傻B	sha B	0
+傻B	sha b	0
 沙阿	sha a	0
 沙岸	sha an	0
 刹把	sha ba	0
@@ -275565,7 +275565,7 @@ ZZZ	Z Z Z	0
 头位	tou wei	0
 头围	tou wei	0
 透味	tou wei	0
-头文字D	tou wen zi D	0
+头文字D	tou wen zi d	0
 头屋	tou wu	0
 头屋乡	tou wu xiang	0
 透析法	tou xi fa	0
@@ -277997,11 +277997,11 @@ ZZZ	Z Z Z	0
 卫生棉	wei sheng mian	0
 卫生球	wei sheng qiu	0
 卫生司	wei sheng si	0
-维生素A	wei sheng su A	0
-维生素B	wei sheng su B	0
-维生素C	wei sheng su C	0
-维生素D	wei sheng su D	0
-维生素E	wei sheng su E	0
+维生素A	wei sheng su a	0
+维生素B	wei sheng su b	0
+维生素C	wei sheng su c	0
+维生素D	wei sheng su d	0
+维生素E	wei sheng su e	0
 卫生所	wei sheng suo	0
 微生态	wei sheng tai	0
 卫生厅	wei sheng ting	0
@@ -298498,7 +298498,7 @@ ZZZ	Z Z Z	0
 专座	zhuan zuo	0
 转作	zhuan zuo	0
 转做	zhuan zuo	0
-装B	zhuang B	0
+装B	zhuang b	0
 妆扮	zhuang ban	0
 装比	zhuang bi	0
 装逼犯	zhuang bi fan	0
