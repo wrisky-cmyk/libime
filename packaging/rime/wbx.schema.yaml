@@ -5,7 +5,7 @@
 schema:
   schema_id: wbx
   name: 五笔(wbx)
-  version: "20261202"
+  version: "20261216"
   author:
     - converted from fcitx5 wbx table
   description: |

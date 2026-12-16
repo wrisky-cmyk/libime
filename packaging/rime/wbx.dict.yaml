@@ -5,8 +5,8 @@
 # had there, so no encoder rules are applied.
 ---
 name: wbx
-version: "20261202"
-sort: by_weight
+version: "20261216"
+sort: original
 columns:
   - text
   - code
