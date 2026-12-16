@@ -12,7 +12,7 @@
 
 pkgname=libime-wbx
 pkgver=1.1.18
-pkgrel=1
+pkgrel=5
 pkgdesc='A library to support generic input method implementation (local rebuild with the wbx word additions)'
 arch=('x86_64')
 url='https://github.com/fcitx/libime'
@@ -28,7 +28,7 @@ sha256sums=()
 # The upstream table tarball carries its own wbx.txt. If that copy wins over
 # the in-tree one the dict loses every local addition and comes out at 99774
 # entries instead of the local table, so the build checks the exact byte size.
-_wbx_size=2737177
+_wbx_size=2735369
 
 # No tarball to fetch: build the checkout this PKGBUILD lives in. The
 # PKGBUILD sits in packaging/arch, so walk up to the repository root.
