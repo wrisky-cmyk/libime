@@ -10,7 +10,7 @@ schema:
     - converted from fcitx5 wbx table
   description: |
     五笔码表，源自 fcitx5 的 wbx 表。
-    共 112517 条，含本地增补词。
+    共 136357 条，含本地增补词。
     敲 z 键进入拼音反查。
   dependencies:
     - pinyin_simp
@@ -22,6 +22,7 @@ switches:
   - name: full_shape
     states: [ 半角, 全角 ]
   - name: extended_charset
+    reset: 0
     states: [ 常用, 增廣 ]
   - name: ascii_punct
     states: [ 。，, ．， ]
@@ -54,7 +55,8 @@ speller:
 
 translator:
   dictionary: wbx
-  enable_charset_filter: false
+  # 默认只显示常用字（GB2312 范围），可用 Ctrl+g 切到增廣
+  enable_charset_filter: true
   enable_sentence: false
   enable_encoder: false
   encode_commit_history: false
@@ -66,7 +68,8 @@ translator:
 reverse_lookup:
   dictionary: pinyin_simp
   prefix: "z"
-  suffix: "'"
+  # suffix 原为 '（单引号），但 ' 已用作三选键，故改用 / 避免冲突
+  suffix: "/"
   tips: 〔拼音〕
   preedit_format:
     - xform/([nl])v/$1ü/
@@ -78,9 +81,19 @@ punctuator:
 
 key_binder:
   import_preset: default
+  bindings:
+    # Ctrl+g 切换 常用字/增廣字集
+    - { when: always, accept: Control+g, toggle: extended_charset }
+    # 分号/单引号 选第 2/第 3 候选（五笔常见次选、三选习惯）
+    - { when: has_menu, accept: semicolon, send: 2 }
+    - { when: has_menu, accept: apostrophe, send: 3 }
+
+style:
+  # 候选横排（鼠须管/小狼毫生效；fcitx5 用其前端界面设置）
+  horizontal: true
 
 recognizer:
   import_preset: default
   patterns:
     punct: '^/([0-9]0?|[A-Za-z]+)$'
-    reverse_lookup: "^z[a-z]*'?$"
+    reverse_lookup: "^z[a-z]*/?$"
