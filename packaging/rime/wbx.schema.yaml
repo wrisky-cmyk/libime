@@ -5,7 +5,7 @@
 schema:
   schema_id: wbx
   name: 五笔(wbx)
-  version: "20261216"
+  version: "20261219"
   author:
     - converted from fcitx5 wbx table
   description: |
@@ -55,6 +55,9 @@ speller:
 
 translator:
   dictionary: wbx
+  # 关闭用户词典调频：sort: original 只决定词典首次加载顺序，
+  # 开着用户词典会把选过的词记住并往前顶，覆盖掉码表顺序。
+  enable_user_dict: false
   # 默认只显示常用字（GB2312 范围），可用 Ctrl+g 切到增廣
   enable_charset_filter: true
   enable_sentence: false
