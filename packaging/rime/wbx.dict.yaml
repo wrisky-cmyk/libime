@@ -8756,6 +8756,7 @@ columns:
 观览	cmjt	4907
 观照	cmjv	0
 观景	cmjy	0
+观影	cmjy	13706
 駉	cmk	0
 駉	cmkg	0
 騧	cmkg	0
@@ -12585,6 +12586,7 @@ columns:
 万万	dndn	21181
 古已有之	dndp	5717
 碾砣	dndp	0
+万达	dndp	40225
 迈克	dndq	0
 臧	dndt	9849
 感慨万千	dndt	10400
@@ -18982,6 +18984,7 @@ columns:
 求真	fifh	9437
 求救	fifi	12528
 祘	fifi	0
+救救	fifi	12104
 救场	fifn	3698
 远水救不了近火	fifo	0
 求索	fifp	9767
@@ -23118,6 +23121,7 @@ columns:
 天象	gdqj	9666
 吞金	gdqq	3971
 天狗	gdqt	0
+天猫	gdqt	21190
 球面镜	gdqu	0
 天煞	gdqv	0
 一大把	gdrc	0
@@ -28799,6 +28803,7 @@ columns:
 上报	hhrb	26160
 上年	hhrh	66225
 上操	hhrk	4396
+止损	hhrk	13349
 上扬	hhrn	14158
 目的	hhrq	320512
 上手	hhrt	6968
@@ -30290,6 +30295,7 @@ columns:
 洪涝	iaia	18134
 湛江	iaia	21613
 浇灌	iaia	12923
+满满	iaia	18269
 港汊	iaic	0
 泄滩	iaic	0
 江湖	iaid	19960
@@ -37350,6 +37356,7 @@ columns:
 暷	jgjf	0
 是不是	jgjg	121065
 晅	jgjg	0
+旺旺	jgjg	15694
 蝀	jgji	0
 蟪	jgjn	0
 明珠暗投	jgjr	3535
@@ -39088,6 +39095,7 @@ columns:
 蜕	jukq	0
 暗喻	jukw	4301
 暗转	julf	3580
+暗黑	julf	14784
 照章办事	julg	0
 晕头转向	jult	6266
 螪	jum	0
@@ -41228,6 +41236,7 @@ columns:
 距今	khwy	16390
 跌停	khwy	15852
 踓	khwy	0
+中信	khwy	52966
 嘴	khx	122025
 蹿红	khxa	0
 路经	khxc	0
@@ -43789,6 +43798,7 @@ columns:
 转世	lfan	7517
 园区	lfaq	0
 围攻	lfat	21220
+黑莓	lfat	58275
 园子	lfbb	15331
 黑子	lfbb	15332
 团聚	lfbc	18455
@@ -43933,6 +43943,7 @@ columns:
 团团	lflf	58191
 罢黜	lflf	4736
 墨黑	lflf	5685
+转转	lflf	13925
 转车	lflg	5387
 园圃	lflg	4224
 团圆	lflk	15146
@@ -55448,6 +55459,7 @@ columns:
 浌	peol	0
 神采焕发	peon	0
 农家	pepe	38767
+宜家	pepe	25169
 家室	pepg	6836
 家宴	pepj	6886
 宜宾	pepr	0
@@ -57101,8 +57113,10 @@ columns:
 裖	pude	0
 褫夺	pudf	0
 褥	pudf	0
+裸奔	pudf	16535
 袥	pudg	0
 实感	pudg	11373
+初三	pudg	15194
 实在	pudh	35925
 袹	pudj	0
 袻	pudj	0
@@ -57147,6 +57161,7 @@ columns:
 袿	puff	0
 褠	puff	0
 实干	pufg	16086
+初二	pufg	13868
 褂	pufh	0
 衦	pufh	0
 袆	pufh	0
@@ -62355,6 +62370,7 @@ columns:
 钓饵	qqqn	3987
 狰狞	qqqp	10185
 金	qqqq	394477
+狗狗	qqqq	26816
 急匆匆	qqqr	12008
 铆钉	qqqs	4505
 金镑	qqqu	0
@@ -63253,6 +63269,7 @@ columns:
 狼狗	qtqt	8921
 猕猴	qtqt	7569
 猿猴	qtqt	5362
+狗狗	qtqt	26816
 锋镝	qtqu	0
 多愁多病	qtqu	0
 狷急	qtqv	0
@@ -68433,6 +68450,7 @@ columns:
 揔	rqrn	0
 捣鬼	rqrq	7719
 鬼魅	rqrq	5430
+抱抱	rqrq	21057
 换手	rqrt	3834
 拘执	rqrv	0
 年久失修	rqrw	0
@@ -68517,8 +68535,8 @@ columns:
 掐诀	rqyn	3772
 换肩	rqyn	3771
 拘挛	rqyo	0
-的话	rqyt	0
 鬼话	rqyt	8884
+魅族	rqyt	15879
 的说	rqyu	0
 的	rqyy	18181818
 换句话说	rqyy	13105
@@ -70048,6 +70066,7 @@ columns:
 攪	rvqq	0
 搜狐	rvqt	34813
 热狗	rvqt	4285
+搜狗	rvqt	30372
 热键	rvqv	0
 拶	rvqy	0
 鸷鸟	rvqy	0
@@ -70399,6 +70418,7 @@ columns:
 失利	rwtj	23671
 失和	rwtk	5615
 抢种	rwtk	7031
+携程	rwtk	18219
 失血	rwtl	7264
 推向	rwtm	25446
 失身	rwtm	5317
@@ -70419,6 +70439,7 @@ columns:
 摿	rwu	0
 摄像头	rwud	0
 抢着	rwud	0
+推送	rwud	22670
 扮装	rwuf	3642
 白化病	rwug	3608
 失意	rwuj	10619
@@ -72158,6 +72179,7 @@ columns:
 丁当	sgiv	10721
 酸涩	sgiv	5316
 杯	sgiy	202634
+西游	sgiy	12645
 醒	sgj	61709
 桓	sgj	0
 酷暑	sgjf	14887
@@ -75940,6 +75962,7 @@ columns:
 各有千秋	tdtt	6534
 乱乎	tdtu	0
 短简	tdtu	0
+知乎	tdtu	17213
 矮	tdtv	37742
 敌	tdty	93153
 短篇	tdty	12772
@@ -77234,6 +77257,7 @@ columns:
 重罪	tgld	0
 重围	tglf	9793
 智囊团	tglf	6494
+重置	tglf	19379
 微型车	tglg	0
 徚	tgli	0
 重回	tglk	6949
@@ -77314,6 +77338,7 @@ columns:
 生角	tgqe	0
 重镇	tgqf	14719
 重印	tgqg	7083
+生鲜	tgqg	14486
 征象	tgqj	5437
 重名	tgqk	5072
 第一名	tgqk	0
@@ -77814,6 +77839,7 @@ columns:
 自控	thrp	8059
 怎的	thrq	11301
 自白	thrr	7833
+自拍	thrr	22259
 自打	thrs	10525
 自卑	thrt	14434
 延搁	thru	3997
@@ -79135,6 +79161,7 @@ columns:
 自由体操	tmwr	5959
 身体	tmws	308166
 躯体	tmws	17031
+奥体	tmws	12351
 笍	tmwu	0
 身分	tmwv	0
 微分	tmwv	0
@@ -79347,6 +79374,7 @@ columns:
 翻动	tofc	8705
 愁云	tofc	7212
 翻土	toff	0
+翻墙	toff	14956
 秋雨	tofg	0
 翻越	tofh	9484
 翻场	tofn	0
@@ -84278,6 +84306,7 @@ columns:
 总站	ukuh	12126
 总章	ukuj	0
 总部	ukuk	52328
+问问	ukuk	31761
 冲决	ukun	4991
 兑奖	ukuq	5152
 闾阎	ukuq	0
@@ -85541,6 +85570,7 @@ columns:
 新姿	usuq	5756
 新交	usuq	5755
 尊亲	usus	0
+亲亲	usus	12821
 新颜	usut	0
 尊颜	usut	0
 奠立	usuu	0
@@ -87641,6 +87671,7 @@ columns:
 寻租	vfte	11821
 建造	vftf	44023
 姸	vftf	0
+建行	vftf	29086
 那片	vfth	0
 媎	vftj	0
 那种	vftk	52199
@@ -90950,6 +90981,7 @@ columns:
 頜	wgkm	0
 顩	wgkm	0
 龥	wgkm	0
+全员	wgkm	14027
 翕	wgkn	0
 翖	wgkn	0
 鴿	wgko	0
@@ -94677,6 +94709,7 @@ columns:
 货主	wxyg	10551
 货店	wxyh	0
 化为	wxyl	0
+华为	wxyl	38211
 倾谈	wxyo	4342
 华亭	wxyp	0
 倾诉	wxyr	16863
@@ -95108,6 +95141,7 @@ columns:
 伪造	wytf	26702
 信徒	wytf	18178
 偃旗息鼓	wytf	5868
+停靠	wytf	18518
 今生	wytg	9006
 偏重	wytg	14698
 信笺	wytg	8849
@@ -96123,6 +96157,7 @@ columns:
 线形	xgga	5778
 纯青	xgge	0
 纯正	xggh	11396
+线下	xggh	24660
 红玫瑰	xggr	0
 纯平	xggu	0
 絚	xghg	0
@@ -97264,6 +97299,7 @@ columns:
 弥撒	xqra	5297
 约摸	xqra	0
 绝技	xqrf	10415
+纸质	xqrf	14419
 绝后	xqrg	5324
 綯	xqrm	0
 绹	xqrm	0
@@ -100055,6 +100091,7 @@ columns:
 旅游鞋	yiaf	6158
 就范	yiai	7781
 高深莫测	yiai	5527
+京东	yiai	47732
 主治医师	yiaj	12056
 应募	yiaj	4520
 旅游区	yiaq	0
@@ -100971,6 +101008,7 @@ columns:
 调适	ymtd	11154
 高矮	ymtd	6192
 高等	ymtf	32138
+高德	ymtf	15182
 高处	ymth	0
 高利	ymtj	0
 諷	ymtj	0
@@ -131040,6 +131078,7 @@ T	yten	0
 自相水火	tsio	0
 自相鱼肉	tsqm	0
 自谋出路	tybk	0
+入职	tybk	13474
 自负不凡	tqgm	0
 自选商场	ttuf	0
 自郐以下	twng	0
